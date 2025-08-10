@@ -1,0 +1,14 @@
+C:\Users\abody\OneDrive\Desktop\assignment-1-opp\assignment-1-opp\bin\Debug\net9.0\assignment-1-opp.exe
+C:\Users\abody\OneDrive\Desktop\assignment-1-opp\assignment-1-opp\bin\Debug\net9.0\assignment-1-opp.deps.json
+C:\Users\abody\OneDrive\Desktop\assignment-1-opp\assignment-1-opp\bin\Debug\net9.0\assignment-1-opp.runtimeconfig.json
+C:\Users\abody\OneDrive\Desktop\assignment-1-opp\assignment-1-opp\bin\Debug\net9.0\assignment-1-opp.dll
+C:\Users\abody\OneDrive\Desktop\assignment-1-opp\assignment-1-opp\bin\Debug\net9.0\assignment-1-opp.pdb
+C:\Users\abody\OneDrive\Desktop\assignment-1-opp\assignment-1-opp\obj\Debug\net9.0\assignment-1-opp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abody\OneDrive\Desktop\assignment-1-opp\assignment-1-opp\obj\Debug\net9.0\assignment-1-opp.AssemblyInfoInputs.cache
+C:\Users\abody\OneDrive\Desktop\assignment-1-opp\assignment-1-opp\obj\Debug\net9.0\assignment-1-opp.AssemblyInfo.cs
+C:\Users\abody\OneDrive\Desktop\assignment-1-opp\assignment-1-opp\obj\Debug\net9.0\assignment-1-opp.csproj.CoreCompileInputs.cache
+C:\Users\abody\OneDrive\Desktop\assignment-1-opp\assignment-1-opp\obj\Debug\net9.0\assignment-1-opp.dll
+C:\Users\abody\OneDrive\Desktop\assignment-1-opp\assignment-1-opp\obj\Debug\net9.0\refint\assignment-1-opp.dll
+C:\Users\abody\OneDrive\Desktop\assignment-1-opp\assignment-1-opp\obj\Debug\net9.0\assignment-1-opp.pdb
+C:\Users\abody\OneDrive\Desktop\assignment-1-opp\assignment-1-opp\obj\Debug\net9.0\assignment-1-opp.genruntimeconfig.cache
+C:\Users\abody\OneDrive\Desktop\assignment-1-opp\assignment-1-opp\obj\Debug\net9.0\ref\assignment-1-opp.dll

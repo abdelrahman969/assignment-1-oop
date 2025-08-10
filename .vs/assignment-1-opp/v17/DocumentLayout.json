@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\abody\\OneDrive\\Desktop\\assignment-1-opp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA5001CB-1747-4E56-9157-830035401996}|assignment-1-opp\\assignment-1-opp.csproj|c:\\users\\abody\\onedrive\\desktop\\assignment-1-opp\\assignment-1-opp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA5001CB-1747-4E56-9157-830035401996}|assignment-1-opp\\assignment-1-opp.csproj|solutionrelative:assignment-1-opp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\abody\\OneDrive\\Desktop\\assignment-1-opp\\assignment-1-opp\\Program.cs",
+              "RelativeDocumentMoniker": "assignment-1-opp\\Program.cs",
+              "ToolTip": "C:\\Users\\abody\\OneDrive\\Desktop\\assignment-1-opp\\assignment-1-opp\\Program.cs",
+              "RelativeToolTip": "assignment-1-opp\\Program.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAqwHIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T00:51:20.728Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
